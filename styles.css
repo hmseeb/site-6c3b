@@ -119,44 +119,30 @@ a{color:var(--action)}
 .header__nav a:hover{opacity:.62}
 .header__cta{min-height:46px; padding:.6rem 1.25rem; font-size:.96rem; white-space:nowrap}
 
-/* ---------------- Hero: edge-to-edge split ---------------- */
+/* ---------------- Hero: full-screen room ---------------- */
 .hero{
-  position:relative;
-  min-height:100svh;
-  margin-top:calc(var(--header-h) * -1);
-  display:flex; align-items:stretch;
-  background:var(--surface);
-  isolation:isolate;
+  position:relative; isolation:isolate;
+  display:flex; align-items:flex-end;
+  min-height:100svh; margin-top:calc(var(--header-h) * -1);
+  background:var(--ink-deep);
 }
 .hero__photo{
-  position:absolute; inset:0 0 0 auto;
-  width:62%; height:100%;
-  object-fit:cover; object-position:center 62%;
-  z-index:0;
+  position:absolute; inset:0; z-index:-2;
+  width:100%; height:100%;
+  object-fit:cover; object-position:70% 100%;
 }
-.hero__panel{
-  position:relative; z-index:2;
-  width:52%; min-width:min(560px,100%);
-  background:var(--surface);
-  border-radius:0 var(--radius-photo) var(--radius-photo) 0;
-  box-shadow:14px 0 50px -18px rgb(27 38 28 / .38);
-  display:flex; align-items:center;
+.hero::after{
+  content:""; position:absolute; inset:0; z-index:-1;
+  background:linear-gradient(90deg, rgb(27 38 28 / .93) 0%, rgb(27 38 28 / .84) 34%, rgb(27 38 28 / 0) 66%);
 }
-.hero__inner{
-  padding:calc(var(--header-h) + 3rem) clamp(28px,4vw,56px) 3.5rem var(--gutter);
-  max-width:680px; margin-left:auto;
-}
-.hero__inner h1{
-  position:relative; z-index:2;
-  font-size:clamp(2.75rem,4.6vw,3.5rem);
-  text-wrap:balance;
-  max-width:14ch;
-  margin-right:-72px;
-}
-.hero__lede{margin-top:1.4rem; font-size:clamp(1.06rem,1.55vw,1.22rem); max-width:46ch}
-.hero__actions{margin-top:2rem}
+.hero__copy{padding-block:calc(var(--header-h) + 3rem) clamp(3rem,8vh,5.5rem)}
+.hero__copy h1{color:#fff; font-size:clamp(2.7rem,5.2vw,4.6rem); line-height:1.02; max-width:11ch; text-wrap:balance}
+.hero__lede{color:rgb(255 255 255 / .86); font-size:1.18rem; max-width:34ch; margin-top:1.4rem}
+.hero__actions{display:flex; flex-wrap:wrap; align-items:center; gap:.9rem 1.25rem; margin-top:2rem}
+.hero__actions .btn{background:var(--action-bright); color:var(--ink-deep)}
+.hero__actions .btn:hover{background:#6fd9dc}
+.hero__note{color:rgb(255 255 255 / .74); font-size:.98rem}
 .pills{display:flex; flex-wrap:wrap; gap:.55rem}
-.pills--trust{margin-top:1.6rem}
 .pill{
   display:inline-flex; align-items:center;
   padding:.45rem 1rem; border-radius:var(--radius-pill);
@@ -408,24 +394,19 @@ a{color:var(--action)}
 }
 
 @media (max-width:860px){
-  .hero{display:block; min-height:0; margin-top:calc(var(--header-h) * -1)}
-  .hero__photo{
-    position:relative; inset:auto;
-    width:100%; height:46svh; min-height:280px;
-    object-position:88% 100%;
+  .hero{flex-direction:column; align-items:stretch; min-height:calc(100svh - 24px)}
+  .hero picture{position:relative; flex:1 1 0; min-height:38svh}
+  .hero picture::after{
+    content:""; position:absolute; inset:auto 0 0; height:38%;
+    background:linear-gradient(180deg, rgb(27 38 28 / 0), var(--ink-deep));
   }
-  .hero__panel{
-    width:100%; min-width:0;
-    margin-top:-30px;
-    border-radius:var(--radius-photo) var(--radius-photo) 0 0;
-    box-shadow:0 -14px 40px -18px rgb(27 38 28 / .34);
-  }
-  .hero__inner{padding:2.25rem var(--gutter) 2.75rem; max-width:none; margin-left:0}
-  .hero__inner h1{margin-right:0; max-width:none}
-  .hero__lede{margin-top:1rem}
-  .hero__actions{margin-top:1.5rem}
+  .hero::after{content:none}
+  .hero__photo{z-index:0; object-position:62% 100%}
+  .hero__copy{position:relative; margin-top:-1.75rem; padding-block:0 1.5rem}
+  .hero__copy h1{font-size:clamp(2.1rem,9.6vw,3.2rem); max-width:none}
+  .hero__lede{font-size:1.04rem; margin-top:.8rem; max-width:44ch}
+  .hero__actions{margin-top:1.15rem; gap:.6rem}
   .hero__actions .btn{width:100%}
-  .pills--trust{margin-top:1.25rem}
 
   .bleed{display:block; min-height:0; margin-block:clamp(40px,8vw,72px)}
   .bleed__photo{position:relative; height:clamp(230px,38svh,320px)}
