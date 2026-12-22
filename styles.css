@@ -224,8 +224,10 @@ a{color:var(--action)}
 .explainer__figure img{
   width:calc(100% + clamp(28px,5vw,88px));
   max-width:none;
-  height:clamp(320px,42vw,520px);
+  height:auto;
+  aspect-ratio:4 / 3;
   object-fit:cover;
+  object-position:center 75%;
   border-radius:var(--radius-photo);
   box-shadow:var(--shadow-lift);
 }
@@ -395,7 +397,7 @@ a{color:var(--action)}
   .header__nav{display:none}
   .service__grid,.process__grid,.estimate__grid,.explainer__panel{grid-template-columns:minmax(0,1fr)}
   .process__figure{order:2}
-  .explainer__figure img{width:100%; height:clamp(300px,52vw,430px)}
+  .explainer__figure img{width:100%; height:auto; aspect-ratio:4 / 3}
   .explainer__copy{padding-block:clamp(2.25rem,5vw,3rem) 0}
   .explainer__panel::before{inset:-4% calc(var(--gutter) * -1) -5% calc(var(--gutter) * -1)}
   .explainer__panel{padding-bottom:clamp(2.25rem,5vw,3rem)}
