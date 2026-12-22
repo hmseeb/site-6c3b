@@ -321,7 +321,9 @@ a{color:var(--action)}
   background:var(--action-tint); color:var(--action-hover);
 }
 .formcard__status.is-error{background:#fbe9e6; color:#8a2b1c}
-.form{display:grid; gap:1.1rem}
+.form,.form__fields{display:grid; gap:1.1rem}
+.form__fields{border:0; margin:0; padding:0; min-width:0}
+.form__fields:disabled{opacity:.65}
 .form.is-hidden{display:none}
 .field{display:grid; gap:.42rem}
 .field label{color:var(--ink); font-weight:600; font-size:.95rem}
@@ -455,6 +457,13 @@ a{color:var(--action)}
   .cta-inline__note{text-align:center}
   .step{gap:.9rem}
   .step__num{width:46px; height:46px; border-radius:14px; font-size:1.05rem}
+}
+
+@media (max-width:359px){
+  .header__cta{padding:.5rem .7rem; font-size:.78rem}
+  .brand{gap:.4rem}
+  .brand__name{font-size:.92rem}
+  .header__inner{gap:.4rem}
 }
 
 @media (prefers-reduced-motion:reduce){
