@@ -247,7 +247,7 @@ a{color:var(--action)}
 .process__grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:clamp(2rem,5vw,4.5rem); align-items:center}
 .process__figure{margin:0}
 .process__figure img{
-  width:100%; height:clamp(340px,44vw,560px); object-fit:cover;
+  width:100%; height:clamp(340px,44vw,560px); object-fit:cover; object-position:100% 60%;
   border-radius:var(--radius-photo); box-shadow:var(--shadow-lift);
 }
 .steps{display:grid; gap:1.4rem; margin-top:2.2rem; counter-reset:s}
