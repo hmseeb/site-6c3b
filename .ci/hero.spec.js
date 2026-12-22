@@ -1,5 +1,5 @@
 const { test, expect } = require('@playwright/test');
-for (const v of ['hero-a', 'hero-b']) for (const [w, h] of [[320, 640], [390, 780], [768, 1024], [1366, 768], [1920, 1000]])
+for (const v of ['index']) for (const [w, h] of [[320, 640], [390, 780], [768, 1024], [1366, 768], [1920, 1000]])
   test(`${v} ${w}`, async ({ page }) => {
     await page.setViewportSize({ width: w, height: h });
     await page.route(u => u.hostname !== '127.0.0.1', r => r.abort());
