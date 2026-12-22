@@ -17,3 +17,12 @@ test('How it works shows wood-look tile, not the stone-look photo', async ({ pag
   expect.soft(await img.getAttribute('src')).not.toMatch(/11806490/);
   expect.soft(await img.getAttribute('alt')).toMatch(/wood-look/i);
 });
+test('a mid-size phone downloads a light hero photo', async ({ browser }) => {
+  const c = await browser.newContext({ viewport: { width: 412, height: 823 }, deviceScaleFactor: 1.75, isMobile: true });
+  const page = await c.newPage(); const got = [];
+  page.on('response', r => { if (/wood-look-(planks|room)/.test(r.url())) got.push(r.url().split('/').pop()); });
+  await page.route(u => u.hostname !== '127.0.0.1', r => r.abort());
+  await page.goto('/'); await page.waitForTimeout(500);
+  expect([...new Set(got)]).toEqual([expect.stringMatching(/planks-\w+-1200\.webp$/)]);
+  await c.close();
+});
