@@ -394,10 +394,15 @@ a{color:var(--action)}
 }
 
 @media (max-width:860px){
-  .hero{min-height:calc(100svh - 24px)}
-  .hero__photo{height:52%; object-position:62% 100%}
-  .hero::after{background:linear-gradient(180deg, rgb(27 38 28 / 0) 34%, rgb(27 38 28 / .55) 43%, var(--ink-deep) 52%)}
-  .hero__copy{padding-block:46svh 1.5rem}
+  .hero{flex-direction:column; align-items:stretch; min-height:calc(100svh - 24px)}
+  .hero picture{position:relative; flex:1 1 0; min-height:38svh}
+  .hero picture::after{
+    content:""; position:absolute; inset:auto 0 0; height:38%;
+    background:linear-gradient(180deg, rgb(27 38 28 / 0), var(--ink-deep));
+  }
+  .hero::after{content:none}
+  .hero__photo{z-index:0; object-position:62% 100%}
+  .hero__copy{position:relative; margin-top:-1.75rem; padding-block:0 1.5rem}
   .hero__copy h1{font-size:clamp(2.1rem,9.6vw,3.2rem); max-width:none}
   .hero__lede{font-size:1.04rem; margin-top:.8rem; max-width:44ch}
   .hero__actions{margin-top:1.15rem; gap:.6rem}
