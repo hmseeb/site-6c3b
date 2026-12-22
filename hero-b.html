@@ -84,7 +84,7 @@
 <link rel="preload" href="/assets/gsb/fonts/barlow-latin-4f0f26f139.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="style" href="/styles.css">
 <link rel="stylesheet" href="/styles.css">
-<link rel="preload" as="image" href="/assets/gsb/img/wood-look-floor-a062dafcbd-1200.webp" imagesrcset="/assets/gsb/img/wood-look-floor-a062dafcbd-480.webp 480w, /assets/gsb/img/wood-look-floor-a062dafcbd-800.webp 800w, /assets/gsb/img/wood-look-floor-a062dafcbd-1200.webp 1200w, /assets/gsb/img/wood-look-floor-a062dafcbd-1600.webp 1600w, /assets/gsb/img/wood-look-floor-a062dafcbd-2200.webp 2200w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/gsb/img/wood-look-floor-d75c340713-1200.webp" imagesrcset="/assets/gsb/img/wood-look-floor-d75c340713-480.webp 480w, /assets/gsb/img/wood-look-floor-d75c340713-800.webp 800w, /assets/gsb/img/wood-look-floor-d75c340713-1200.webp 1200w, /assets/gsb/img/wood-look-floor-d75c340713-1600.webp 1600w, /assets/gsb/img/wood-look-floor-d75c340713-2200.webp 2200w" imagesizes="100vw" fetchpriority="high">
 <style>
 .hero__photo,.hero__lede,.hero__actions,.hero h1{position:static;margin:0}
 .hero h1{max-width:none;text-wrap:balance}
@@ -92,15 +92,19 @@
 .hero__note{font-size:.98rem}
 
 .hero{display:flex;flex-direction:column;min-height:calc(100svh - var(--header-h));margin-top:0;background:var(--surface)}
-.hero__copy{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1.5rem clamp(2rem,5vw,5rem);align-items:end;padding-block:clamp(2.5rem,7vh,5rem) clamp(2.25rem,6vh,4rem)}
-.hero h1{font-size:clamp(2.6rem,5.7vw,4.9rem);line-height:1}
-.hero .hero__lede{font-size:1.16rem;max-width:36ch}
-.hero .hero__actions{margin-top:1.5rem}
+.hero__copy{padding-block:clamp(2.25rem,7vh,5rem) clamp(2rem,5.5vh,3.75rem)}
+.hero__copy>div{display:flex;align-items:center;justify-content:space-between;gap:1.25rem 3rem;margin-top:1.6rem}
+.hero h1 span{display:block}
+.hero h1{font-size:clamp(2.6rem,6.3vw,5.6rem);line-height:.98;letter-spacing:-.032em}
+.hero .hero__lede{font-size:1.18rem;max-width:44ch}
+.hero__actions{flex:none}
 .hero__note{color:var(--muted)}
 .hero .hero__photo{flex:1 1 0;width:100%;height:auto;min-height:300px;object-fit:cover;object-position:50% 60%}
 @media (max-width:860px){
  .hero{min-height:calc(100svh - 64px)}
- .hero__copy{grid-template-columns:minmax(0,1fr);padding-block:2rem 1.75rem}
+ .hero__copy{padding-block:2rem 1.75rem}
+ .hero__copy>div{display:block;margin-top:1.1rem}
+ .hero h1 span{display:inline}
  .hero h1{font-size:clamp(2.35rem,11.4vw,3.4rem)}
  .hero .hero__lede{font-size:1.06rem}
  .hero .hero__actions{margin-top:1.25rem}
@@ -134,8 +138,8 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero" aria-labelledby="hero-title">
-    <div class="shell hero__copy"><h1 id="hero-title">Wood-look tile floors in Springfield, Missouri</h1><div><p class="hero__lede">The warmth of wood planks in hard ceramic tile. Set, spaced and grouted by Amayesing Floors.</p><div class="hero__actions"><a class="btn btn--action btn--lg" href="#estimate">Get a free estimate</a><p class="hero__note">Ask about same-day availability.</p></div></div></div>
-    <img class="hero__photo" src="/assets/gsb/img/wood-look-floor-a062dafcbd-1200.webp" alt="Wood-look plank tiles with grout lines between them" width="2200" height="876" fetchpriority="high" decoding="async" srcset="/assets/gsb/img/wood-look-floor-a062dafcbd-480.webp 480w, /assets/gsb/img/wood-look-floor-a062dafcbd-800.webp 800w, /assets/gsb/img/wood-look-floor-a062dafcbd-1200.webp 1200w, /assets/gsb/img/wood-look-floor-a062dafcbd-1600.webp 1600w, /assets/gsb/img/wood-look-floor-a062dafcbd-2200.webp 2200w" sizes="100vw">
+    <div class="shell hero__copy"><h1 id="hero-title"><span>Wood-look tile floors</span> <span>in Springfield, Missouri</span></h1><div><p class="hero__lede">The warmth of wood planks in hard ceramic tile. Set, spaced and grouted by Amayesing Floors.</p><div class="hero__actions"><a class="btn btn--action btn--lg" href="#estimate">Get a free estimate</a><p class="hero__note">Ask about same-day availability.</p></div></div></div>
+    <img class="hero__photo" src="/assets/gsb/img/wood-look-floor-d75c340713-1200.webp" alt="Wood-look plank tiles with grout lines between them" width="2200" height="946" fetchpriority="high" decoding="async" srcset="/assets/gsb/img/wood-look-floor-d75c340713-480.webp 480w, /assets/gsb/img/wood-look-floor-d75c340713-800.webp 800w, /assets/gsb/img/wood-look-floor-d75c340713-1200.webp 1200w, /assets/gsb/img/wood-look-floor-d75c340713-1600.webp 1600w, /assets/gsb/img/wood-look-floor-d75c340713-2200.webp 2200w" sizes="100vw">
   </section>
 
   <!-- ============ THE SERVICE ============ -->
