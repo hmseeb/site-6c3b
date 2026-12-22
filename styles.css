@@ -248,9 +248,9 @@ a{color:var(--action)}
 .bleed__scrim{
   position:absolute; inset:0; z-index:1;
   background:linear-gradient(100deg,
-    rgb(45 58 46 / .92) 0%,
-    rgb(45 58 46 / .78) 34%,
-    rgb(45 58 46 / 0) 62%);
+    rgb(45 58 46 / .94) 0%,
+    rgb(45 58 46 / .88) 42%,
+    rgb(45 58 46 / 0) 74%);
 }
 .bleed__inner{position:relative; z-index:2}
 .bleed__col{max-width:30rem}
@@ -412,7 +412,7 @@ a{color:var(--action)}
   .hero__photo{
     position:relative; inset:auto;
     width:100%; height:46svh; min-height:280px;
-    object-position:center 68%;
+    object-position:88% 100%;
   }
   .hero__panel{
     width:100%; min-width:0;
