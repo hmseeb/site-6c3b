@@ -242,11 +242,9 @@ a{color:var(--action)}
 .bleed__scrim{
   position:absolute; inset:0; z-index:1;
   background:linear-gradient(100deg,
-    rgb(27 38 28 / .94) 0%,
-    rgb(27 38 28 / .86) 30%,
-    rgb(27 38 28 / .42) 55%,
-    rgb(27 38 28 / .06) 78%,
-    transparent 92%);
+    rgb(45 58 46 / .92) 0%,
+    rgb(45 58 46 / .78) 34%,
+    rgb(45 58 46 / 0) 62%);
 }
 .bleed__inner{position:relative; z-index:2}
 .bleed__col{max-width:30rem}
