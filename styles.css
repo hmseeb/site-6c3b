@@ -146,6 +146,12 @@ a{color:var(--action)}
   padding:calc(var(--header-h) + 3rem) clamp(28px,4vw,56px) 3.5rem var(--gutter);
   max-width:680px; margin-left:auto;
 }
+.hero__inner h1{
+  position:relative; z-index:2;
+  text-wrap:balance;
+  max-width:12ch;
+  margin-right:-72px;
+}
 .hero__lede{margin-top:1.4rem; font-size:clamp(1.06rem,1.55vw,1.22rem); max-width:46ch}
 .hero__actions{margin-top:2rem}
 .pills{display:flex; flex-wrap:wrap; gap:.55rem}
@@ -410,6 +416,7 @@ a{color:var(--action)}
     box-shadow:0 -14px 40px -18px rgb(27 38 28 / .34);
   }
   .hero__inner{padding:2.25rem var(--gutter) 2.75rem; max-width:none; margin-left:0}
+  .hero__inner h1{margin-right:0; max-width:none}
   .hero__lede{margin-top:1rem}
   .hero__actions{margin-top:1.5rem}
   .hero__actions .btn{width:100%}
