@@ -223,6 +223,18 @@ a{color:var(--action)}
   box-shadow:var(--shadow-lift);
 }
 
+/* ---------------- Own work ---------------- */
+.work{padding-top:0}
+.work__grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(12px,2vw,24px); margin-top:2.2rem}
+.work__item--wide{grid-column:span 2}
+.work__item figure{margin:0; height:100%; display:flex; flex-direction:column}
+.work__item img{width:100%; height:clamp(200px,30vw,380px); object-fit:cover; border-radius:var(--radius-photo); box-shadow:var(--shadow-soft)}
+.work__item figcaption{margin-top:.7rem; color:var(--ink); font-weight:600; font-size:.98rem}
+@media (max-width:860px){
+  .work__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .work__item img{height:clamp(150px,44vw,320px)}
+}
+
 /* ---------------- Distinctive full-bleed moment ---------------- */
 .bleed{
   position:relative; isolation:isolate;
