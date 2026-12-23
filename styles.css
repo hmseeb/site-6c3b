@@ -119,6 +119,9 @@ a{color:var(--action)}
 .header__nav a:hover{opacity:.62}
 .header__cta{min-height:46px; padding:.6rem 1.25rem; font-size:.96rem; white-space:nowrap}
 
+.tel{display:inline-flex; align-items:center; min-height:44px; color:inherit; font-weight:700; white-space:nowrap; text-underline-offset:.2em}
+.header__tel{color:var(--ink); text-decoration:none}
+
 /* ---------------- Hero: full-screen room ---------------- */
 .hero{
   position:relative; isolation:isolate;
@@ -370,6 +373,7 @@ a{color:var(--action)}
 .footer__brand{display:flex; align-items:center; gap:.85rem}
 .footer__name{color:#fff; font-weight:800; font-size:1.08rem; letter-spacing:-.02em; line-height:1.2}
 .footer__line{font-size:.93rem; margin-top:.15rem}
+.footer__contact{display:flex; flex-wrap:wrap; gap:0 1.25rem; color:#fff; font-size:.95rem}
 .footer__nav{display:flex; flex-wrap:wrap; gap:0 1.6rem}
 .footer__nav a{
   display:inline-flex; align-items:center; min-height:44px;
@@ -385,6 +389,7 @@ a{color:var(--action)}
    ============================================================ */
 @media (max-width:1040px){
   .header__nav{display:none}
+  .rows--services{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
   .service__grid,.process__grid,.estimate__grid,.explainer__panel{grid-template-columns:minmax(0,1fr)}
   .process__figure{order:2}
   .explainer__figure img{width:100%; height:auto; aspect-ratio:4 / 3}
@@ -428,7 +433,7 @@ a{color:var(--action)}
 @media (max-width:560px){
   :root{--section-y:clamp(56px,11vw,76px)}
   .header__cta{min-height:44px; padding:.55rem .9rem; font-size:.85rem}
-  .brand__place{display:none}
+  .brand__place,.header__tel{display:none}
   .brand{gap:.55rem}
   .brand__mark{width:30px; height:30px; border-radius:9px}
   .brand__name{font-size:1rem; white-space:nowrap}
